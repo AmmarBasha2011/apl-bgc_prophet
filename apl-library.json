@@ -1,20 +1,20 @@
 {
-  "name": "bgc_prophet",
-  "package": "bgc-prophet",
-  "version": "1.0.0",
-  "title": "مكتبة bgc_prophet — مكتبة bgc_prophet للغة APL للغة APL",
-  "description": "مكتبة bgc_prophet للغة APL. كلمات عربية للغة APL تلف حزمة bgc_prophet.",
-  "entry": "bgc_prophet_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bgc-prophet"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bgc_prophet"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bgc_prophet"
+ "name": "bgc_prophet",
+ "package": "bgc-prophet",
+ "version": "1.0.0",
+ "title": "مكتبة bgc_prophet للغة APL",
+ "description": "مكتبة bgc_prophet للغة APL. كلمات عربية للغة APL تلف حزمة bgc_prophet.",
+ "entry": "bgc_prophet_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bgc-prophet"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bgc_prophet"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bgc_prophet"
 }
